@@ -9,7 +9,10 @@
     "format:check": "prettier --config ./.prettierrc --list-different \"src/{app,environments,assets}/**/*{.ts,.js,.json,.css,.scss}\"",
     "format:fix": "pretty-quick --staged",
     "lint": "ng lint",
-    "prepare": "husky"
+    "prepare": "husky",
+    "build:api": "tsc -p api/tsconfig.json --outDir dist-api",
+    "build:railway": "npm run build && npm run build:api",
+    "start": "node server.mjs"
   },
   "private": true,
   "dependencies": {
