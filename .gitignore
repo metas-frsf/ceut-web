@@ -58,3 +58,6 @@ Thumbs.db
 CLAUDE.md
 AGENTS.md
 .claude
+
+# Build de la API para el servidor Node (Railway)
+/dist-api
